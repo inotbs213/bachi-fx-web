@@ -1,0 +1,6 @@
+flask
+gunicorn
+yfinance
+feedparser
+requests
+python-dotenv
